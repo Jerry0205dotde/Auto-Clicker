@@ -1,12 +1,12 @@
 # Maintainer: Klickmeister contributors
 pkgname=klickmeister
 pkgver=0.1.4
-pkgrel=1
+pkgrel=2
 pkgdesc='Auto clicker for KDE Plasma on Wayland'
 arch=('x86_64')
 url='https://github.com/Jerry0205dotde/Auto-Clicker'
 license=('MIT')
-depends=('gcc-libs' 'glibc' 'kirigami' 'kwindowsystem' 'qqc2-desktop-style' 'qt6-base' 'qt6-declarative' 'qt6-wayland' 'xdg-desktop-portal' 'xdg-desktop-portal-kde')
+depends=('glibc' 'kirigami' 'kwindowsystem' 'libgcc' 'libstdc++' 'qqc2-desktop-style' 'qt6-base' 'qt6-declarative' 'qt6-wayland' 'xdg-desktop-portal' 'xdg-desktop-portal-kde')
 makedepends=('cargo' 'clang' 'lld' 'pkgconf' 'qt6-tools' 'rust')
 options=('!lto')
 # Pinned source for standalone builds; releases use their own source snapshot.
